@@ -1,6 +1,5 @@
 (() => {
   const USD_RATE = 3.04;
-  const UP_VALUE = 2400; // ориентир стоимости 1 УП на конец 2026 (2 386 BYN на 01.08.2026 + ИПЦ)
 
   const CITIES = [
     {
@@ -442,9 +441,9 @@
     data.forEach((d, idx) => {
       const gx = padL + idx * groupW + (groupW - barW * 3 - 6) / 2;
       const items = [
-        { val: d.bank, color: '#1d4ed8', x: gx },
-        { val: d.jb, color: d.jb > state.comfort ? '#b91c1c' : '#0f6b4a', x: gx + barW + 3 },
-        { val: d.gss, color: '#d97706', x: gx + (barW + 3) * 2 }
+        { val: d.bank, color: '#4D69AE', x: gx },
+        { val: d.jb, color: d.jb > state.comfort ? '#CF2E2E' : '#80B564', x: gx + barW + 3 },
+        { val: d.gss, color: '#439FDE', x: gx + (barW + 3) * 2 }
       ];
       items.forEach((it) => {
         if (it.val <= 0) return;
