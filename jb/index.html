@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жильё по карману — честное сравнение кредита, ГосСЖСС, аренды и «Жилищного баланса» в Беларуси (2026–2027)</title>
+  <meta name="description" content="Рассчитайте доступную квартиру по бюджету семьи и сравните 4 способа покупки жилья в Беларуси в 2026–2027 году: банковский кредит, ГосСЖСС Беларусбанка, ПК «Жилищный баланс» и аренду с накоплением.">
+  <meta property="og:title" content="Жильё по карману — сравнение способов покупки квартиры в Беларуси (2026–2027)">
+  <meta property="og:description" content="Калькулятор без обязательного телефона: реальные ставки банков РБ, математика ПК «Жилищный баланс» и помесячный график нагрузки семьи.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Schema.org JSON-LD для SEO и GEO (Google AI Overviews, Яндекс Алиса, ChatGPT, Perplexity) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Жильё по карману — калькулятор 4 способов покупки квартиры в Беларуси",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "ru-BY",
+        "description": "Интерактивный калькулятор сравнения банковского кредита, ГосСЖСС Беларусбанка, ПК «Жилищный баланс» и аренды с накоплением по 8 городам Беларуси."
+      },
+      {
+        "@type": "Article",
+        "headline": "Жилищный баланс в Беларуси (2026–2027): математика, условия и сравнение с кредитами банков",
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-17",
+        "inLanguage": "ru-BY",
+        "author": {
+          "@type": "Organization",
+          "name": "Жильё по карману"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "На кого оформляется квартира в ПК «Жилищный баланс» до полной выплаты?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "До полного расчёта собственником квартиры остаётся потребительский кооператив «Жилищный баланс». Участник заселяется по бессрочному договору найма, прописывает семью и платит стандартные ЖКУ. После последнего платежа квартира переоформляется в собственность участника."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Какие реальные взносы и переплаты есть в «Жилищном балансе»?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "По форме «Ц»: ориентировочный вступительный взнос 0,5% от целевой стоимости жилья; при покупке квартиры — единовременный членский взнос 5% от суммы дофинансирования кооперативом; на этапе выкупа — 0,5% в месяц от невыкупленного остатка (0,475% членский взнос + 0,025% взнос за пользование) плюс индексация учётного пая по официальному ИПЦ Белстата."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Можно ли участвовать в «Жилищном балансе» без справки о доходах или как ИП?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Да, кооператив не требует справок о доходах и поручителей. При этом участнику всё равно нужен реальный регулярный доход и резерв, чтобы выдерживать этап накопления и ежемесячные платежи после заселения."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как выйти из кооператива и вернуть деньги?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "На этапе накопления паенакопления возвращаются в течение 30 календарных дней по текущему курсу учётного пая (вступительный взнос обычно не возвращается, с положительной разницы сверх внесённых сумм удерживается подоходный налог). После покупки квартиры выйти можно через замену участника или полный выкуп и последующую продажу."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">ЖК</span>
+        <div>
+          <div class="brand-name">Жильё по карману</div>
+          <div class="brand-sub">Независимый расчёт покупки жилья в Беларуси</div>
+        </div>
+      </div>
+      <nav class="header-nav" aria-label="Разделы страницы">
+        <a href="#calculator">Калькулятор</a>
+        <a href="#comparison">Сравнение 4 путей</a>
+        <a href="#jb-math">Математика ЖБ</a>
+        <a href="#cities">Цены по городам</a>
+        <a href="#faq">Неудобные вопросы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + актуальный срез (GEO-блок) -->
+    <section class="hero">
+      <div class="container">
+        <div class="data-stamp">
+          <span>Актуализировано: декабрь 2026</span>
+          <span class="sep">·</span>
+          <span>СР НБРБ: 9,25%</span>
+          <span class="sep">·</span>
+          <span>Курс USD: 3,04 BYN</span>
+          <span class="sep">·</span>
+          <span>ИПЦ (инфляция): 5,0% г/г</span>
+        </div>
+
+        <h1>Какую квартиру вы можете себе позволить в Беларуси в 2026–2027 году</h1>
+        <p class="hero-lead">
+          Сравните на одних и тех же цифрах четыре реальных пути к квартире: банковский кредит (Беларусбанк и коммерческие банки), ГосСЖСС, потребительский кооператив «Жилищный баланс» и самостоятельное накопление в аренде. Предварительный расчёт и помесячный график доступны сразу — без ввода телефона.
+        </p>
+
+        <div class="hero-metrics">
+          <div class="metric-pill">
+            <div class="metric-val">14,2–14,4%</div>
+            <div class="metric-label">Основная ставка «Ипотеки Экспресс» Беларусбанка</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-val">10,25%</div>
+            <div class="metric-label">Кредит по ГосСЖСС (после 26–62 мес накопления)</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-val">от 6–7 мес</div>
+            <div class="metric-label">Мин. срок накопления в ЖБ (в среднем 1,5–2,5 года)</div>
+          </div>
+          <div class="metric-pill">
+            <div class="metric-val">7 400+</div>
+            <div class="metric-label">Квартир и домов куплено через ЖБ с 2014 года</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Интерактивный калькулятор (AIOPA + OPENCITY) -->
+    <section id="calculator" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Расчёт под вашу ситуацию</h2>
+          <div class="mode-switch" role="tablist" aria-label="Режим расчёта">
+            <button type="button" class="mode-btn active" data-mode="budget" role="tab" aria-selected="true">От бюджета семьи</button>
+            <button type="button" class="mode-btn" data-mode="property" role="tab" aria-selected="false">От конкретной квартиры</button>
+          </div>
+        </div>
+
+        <div class="scenario-bar">
+          <span class="scenario-label">Быстрый сценарий:</span>
+          <button type="button" class="scenario-pill" data-scenario="renter">Снимаю квартиру</button>
+          <button type="button" class="scenario-pill" data-scenario="family">Семье стало тесно</button>
+          <button type="button" class="scenario-pill" data-scenario="ip">ИП / банк отказал</button>
+          <button type="button" class="scenario-pill" data-scenario="compare">Сравниваю с кредитом</button>
+        </div>
+        <p class="scenario-hint" id="scenarioHint"></p>
+
+        <div class="calc-grid">
+          <!-- Левая колонка: ввод данных -->
+          <div class="card calc-inputs">
+            <div class="field-row">
+              <label for="citySelect">Город</label>
+              <select id="citySelect"></select>
+              <div class="field-hint" id="cityHint"></div>
+            </div>
+
+            <div class="field-row" id="propertyPriceWrap">
+              <div class="label-inline">
+                <label for="priceInput">Стоимость квартиры</label>
+                <span class="value-badge" id="priceBadge"></span>
+              </div>
+              <input type="range" id="priceRange" min="80000" max="450000" step="5000" value="130000">
+              <div class="preset-row" id="pricePresets"></div>
+            </div>
+
+            <div class="field-row">
+              <div class="label-inline">
+                <label for="incomeRange">Доход семьи в месяц (на руки)</label>
+                <span class="value-badge" id="incomeBadge"></span>
+              </div>
+              <input type="range" id="incomeRange" min="1500" max="12000" step="250" value="4000">
+            </div>
+
+            <div class="field-row">
+              <div class="label-inline">
+                <label for="savingsRange">Стартовые накопления</label>
+                <span class="value-badge" id="savingsBadge"></span>
+              </div>
+              <input type="range" id="savingsRange" min="0" max="150000" step="2500" value="20000">
+            </div>
+
+            <div class="field-row">
+              <div class="label-inline">
+                <label for="comfortRange">Комфортный платёж на жильё в месяц</label>
+                <span class="value-badge" id="comfortBadge"></span>
+              </div>
+              <input type="range" id="comfortRange" min="400" max="5000" step="100" value="1600">
+              <div class="field-hint">Сколько семья готова отдавать ежемесячно (включая аренду, если снимаете).</div>
+            </div>
+
+            <div class="two-col-fields">
+              <div class="field-row">
+                <div class="label-inline">
+                  <label for="rentRange">Текущая аренда</label>
+                  <span class="value-badge" id="rentBadge"></span>
+                </div>
+                <input type="range" id="rentRange" min="0" max="2500" step="50" value="800">
+              </div>
+
+              <div class="field-row">
+                <div class="label-inline">
+                  <label for="termRange">Горизонт (лет)</label>
+                  <span class="value-badge" id="termBadge"></span>
+                </div>
+                <input type="range" id="termRange" min="5" max="15" step="1" value="12">
+              </div>
+            </div>
+
+            <div class="two-col-fields">
+              <div class="field-row">
+                <label for="statusSelect">Подтверждение дохода</label>
+                <select id="statusSelect">
+                  <option value="employed">Официальная зарплата (найм)</option>
+                  <option value="ip">ИП / самозанятый / переменный доход</option>
+                  <option value="rejected">Банк уже отказал или одобрил мало</option>
+                </select>
+              </div>
+
+              <div class="field-row">
+                <div class="label-inline">
+                  <label for="inflationRange">Прогноз ИПЦ (инфляция)</label>
+                  <span class="value-badge" id="inflationBadge"></span>
+                </div>
+                <input type="range" id="inflationRange" min="3" max="10" step="0.5" value="5">
+              </div>
+            </div>
+          </div>
+
+          <!-- Правая колонка: быстрый вывод (AIOPA-блок + 4 карточки) -->
+          <div class="calc-results">
+            <div class="card budget-summary" id="budgetSummaryBox">
+              <div class="summary-kicker" id="summaryKicker">Доступный бюджет по вашей семье</div>
+              <div class="summary-main" id="summaryMain"></div>
+              <p class="summary-note" id="summaryNote"></p>
+            </div>
+
+            <div class="paths-grid" id="pathsGrid"></div>
+          </div>
+        </div>
+
+        <!-- График помесячной нагрузки (OPENCITY-блок) -->
+        <div class="card timeline-card">
+          <div class="timeline-head">
+            <div>
+              <h3>График ежемесячной нагрузки по годам (включая аренду до заселения)</h3>
+              <p class="muted">Пунктирная линия — ваш комфортный бюджет. Столбцы выше линии показывают период двойной нагрузки (аренда + накопление) или риска перегрузки бюджета.</p>
+            </div>
+            <div class="timeline-legend">
+              <span class="leg-item"><i class="dot dot-bank"></i>Банк (14,4%)</span>
+              <span class="leg-item"><i class="dot dot-jb"></i>ЖБ «Ц» (с ИПЦ)</span>
+              <span class="leg-item"><i class="dot dot-gss"></i>ГосСЖСС (10,25%)</span>
+              <span class="leg-item"><i class="dot dot-limit"></i>Комфортный бюджет</span>
+            </div>
+          </div>
+          <div id="timelineChart" class="timeline-chart" aria-label="График нагрузки по годам"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Таблица честного сравнения 4 путей -->
+    <section id="comparison" class="section section-alt">
+      <div class="container">
+        <h2>Подробное сравнение четырёх способов на вашей квартире</h2>
+        <p class="section-sub">Цифры пересчитываются автоматически при изменении параметров выше. Для рассрочки застройщика (обычно ПВ 20–50%, срок 1–5 лет и привязка к EUR/USD) действует отдельная оговорка: она ограничена одним жилым комплексом.</p>
+
+        <div class="table-wrap card">
+          <table class="compare-table" id="compareTable">
+            <thead>
+              <tr>
+                <th>Параметр</th>
+                <th>Банковский кредит (14,4%)</th>
+                <th>ГосСЖСС Беларусбанка</th>
+                <th>ПК «Жилищный баланс» (Ц)</th>
+                <th>Аренда + копить самому</th>
+              </tr>
+            </thead>
+            <tbody id="compareTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Математика ЖБ (всё, что говорят на КК и ИК) -->
+    <section id="jb-math" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Как устроен ПК «Жилищный баланс»: математика без рекламных сокращений</h2>
+          <div class="mode-switch" role="tablist" aria-label="Форма участия ЖБ">
+            <button type="button" class="form-btn active" data-form="C">Форма «Ц» (целевая)</button>
+            <button type="button" class="form-btn" data-form="D">Форма «Д» («Копилка»)</button>
+          </div>
+        </div>
+
+        <div id="jbFormContent" class="card math-card"></div>
+
+        <div class="two-col-cards">
+          <div class="card">
+            <h3>Кому «Жилищный баланс» подходит</h3>
+            <ul class="clean-list good-list">
+              <li>ИП, самозанятым и людям с переменным или не полностью официальным доходом, которым банк отказывает или режет сумму.</li>
+              <li>Тем, кто хочет купить готовую квартиру на вторичном рынке в своём городе, а не привязываться к одному застройщику.</li>
+              <li>Семьям, которые готовы планово копить 1–2,5 года, имеют финансовый резерв и спокойно принимают переход собственности после полной выплаты.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Кому кооператив НЕ подходит</h3>
+            <ul class="clean-list bad-list">
+              <li>Если нужно въехать в квартиру немедленно и ждать накопительный этап невозможно.</li>
+              <li>Если критичен жёстко фиксированный платёж в рублях без индексации по ИПЦ.</li>
+              <li>Если нет резерва на период совмещения аренды и накопительных взносов.</li>
+              <li>Если банк уже готов выдать вам нужную сумму кредита с комфортным платежом — такой вариант обычно проще и даёт собственность сразу.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card rules-strip">
+          <h3>Просрочка, отсрочка и выход из кооператива (по правилам ЛПА)</h3>
+          <div class="rules-grid">
+            <div>
+              <div class="rule-title">Просрочка</div>
+              <p>На этапе накопления штрафов нет, но замедляется рост рейтинга. На этапе выкупа ежемесячный членский взнос возрастает с 0,475% до штрафных 0,875% (0,9% в месяц от остатка). При длительной неуплате договор найма расторгается.</p>
+            </div>
+            <div>
+              <div class="rule-title">Отсрочка платежа</div>
+              <p>Автоматических «каникул» нет. Правление может предоставить отсрочку на 1–12 месяцев по документально подтверждённым причинам (сокращение, длительная болезнь более 4 месяцев, инвалидность 1–2 группы).</p>
+            </div>
+            <div>
+              <div class="rule-title">Выход из кооператива</div>
+              <p>На этапе накопления паевые средства возвращают в течение 30 календарных дней по текущему курсу УП (вступительный взнос обычно не возвращается, с разницы сверх внесённого удерживается НДФЛ). После покупки — только через замену участника или полный выкуп.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Региональная витрина (КвартаЛаб) -->
+    <section id="cities" class="section section-alt">
+      <div class="container">
+        <h2>Цены на квартиры и аренду по городам Беларуси (декабрь 2026)</h2>
+        <p class="section-sub">Нажмите на любой город, чтобы подставить его цены и аренду в калькулятор выше. Показаны реальные цены сделок на вторичном рынке и медианная аренда однокомнатной квартиры.</p>
+        <div class="cities-grid" id="citiesGrid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ-блок (Анти-пирамида и GEO) -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>Частые и неудобные вопросы</h2>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- Форма выбора получателя (Сравни.ру) -->
+    <section id="next-step" class="section section-alt">
+      <div class="container">
+        <div class="card lead-box">
+          <div class="lead-left">
+            <h2>Сохранить расчёт или отправить заявку выбранному партнёру</h2>
+            <p class="muted">Вы сами выбираете, кому передать расчёт. Никаких автоматических рассылок по всем банкам без вашего согласия.</p>
+
+            <div class="recipient-list" id="recipientList">
+              <label class="recipient-item">
+                <input type="checkbox" name="recipient" value="Сохранить расчёт себе (Telegram / Viber PDF)" checked>
+                <span><strong>Просто прислать расчёт мне</strong> — подробная таблица и график без звонков</span>
+              </label>
+              <label class="recipient-item">
+                <input type="checkbox" name="recipient" value="ПК «Жилищный баланс» (консультация)">
+                <span><strong>ПК «Жилищный баланс»</strong> — запись на коллективную или индивидуальную консультацию с этим расчётом</span>
+              </label>
+              <label class="recipient-item">
+                <input type="checkbox" name="recipient" value="Банки-партнёры (Беларусбанк / Белинвестбанк / Технобанк)">
+                <span><strong>Банки-партнёры</strong> — предварительная проверка одобрения кредита и ставки</span>
+              </label>
+            </div>
+
+            <form id="leadForm" class="lead-form">
+              <div class="two-col-fields">
+                <div class="field-row">
+                  <label for="userName">Как к вам обращаться</label>
+                  <input type="text" id="userName" placeholder="Например, Алексей" required>
+                </div>
+                <div class="field-row">
+                  <label for="userContact">Телефон или Telegram (@username)</label>
+                  <input type="text" id="userContact" placeholder="+375 (29) 000-00-00" required>
+                </div>
+              </div>
+
+              <label class="consent-row">
+                <input type="checkbox" id="consentCheck" required>
+                <span>Согласен на обработку персональных данных и передачу расчёта только отмеченным выше получателям (Закон РБ № 99-З).</span>
+              </label>
+
+              <button type="submit" class="btn-primary">Сформировать карточку расчёта</button>
+            </form>
+          </div>
+
+          <div class="lead-preview">
+            <div class="preview-head">
+              <div class="preview-title">Что попадёт в ваш расчёт</div>
+              <button type="button" id="copyCalcBtn" class="btn-secondary">Скопировать расчёт для семьи</button>
+            </div>
+            <pre id="leadCardPreview" class="preview-code"></pre>
+            <div id="submitResult" class="submit-result" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Жильё по карману</strong> — прототип аналитической платформы сравнения способов покупки жилья в Беларуси.
+      </div>
+      <p class="footer-disclaimer">
+        Расчёты носят справочный характер и не являются публичной офертой, гарантией одобрения банковского кредита или гарантией конкретного срока приобретения объекта в кооперативе. Условия банков (Беларусбанк, Белинвестбанк, Белагропромбанк, Приорбанк, Технобанк) и ПК «Жилищный баланс» приведены на декабрь 2026 года и уточняются на дату заключения договора.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
