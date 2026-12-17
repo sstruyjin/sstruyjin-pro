@@ -577,15 +577,15 @@
 
     // Summary box
     if (state.mode === 'budget') {
-      el.summaryKicker.textContent = `Доступный бюджет семьи · ${city.name}`;
-      el.summaryMain.textContent = `Ориентир квартиры: ${fmt(m.targetPrice)} BYN (${fmtUsd(m.targetPrice)})`;
+      if (el.summaryKicker) el.summaryKicker.textContent = `Доступный бюджет семьи · ${city.name}`;
+      el.summaryMain.textContent = `Доступный бюджет в г. ${city.name}: ~${fmt(m.targetPrice)} BYN (${fmtUsd(m.targetPrice)})`;
       const bankText = state.status === 'rejected'
         ? 'Банковский кредит сейчас ограничен отказом.'
         : `Через банк (14,4% на 20 лет) доступно до ~${fmt(m.maxBankPrice)} BYN.`;
       el.summaryNote.textContent = `${bankText} Через ПК «Жилищный баланс» (на ${state.termYears} лет) — до ~${fmt(m.maxJbPrice)} BYN. Ниже сравнение всех четырёх путей на квартире за ${fmt(m.targetPrice)} BYN.`;
     } else {
-      el.summaryKicker.textContent = `Сравнение на квартире · ${city.name}`;
-      el.summaryMain.textContent = `${fmt(m.targetPrice)} BYN (${fmtUsd(m.targetPrice)})`;
+      if (el.summaryKicker) el.summaryKicker.textContent = `Сравнение на квартире · ${city.name}`;
+      el.summaryMain.textContent = `Сравнение на квартире в г. ${city.name}: ${fmt(m.targetPrice)} BYN (${fmtUsd(m.targetPrice)})`;
       el.summaryNote.textContent = `Стартовые накопления покрывают ${Math.round((state.savings / m.targetPrice) * 100)}% стоимости. Меняйте ползунки слева (в том числе инфляцию ИПЦ), чтобы увидеть, при каких условиях меняется выгодный вариант.`;
     }
 
